@@ -92,7 +92,7 @@ def F(B,W,K,sd,d,al,be,pl,q):
   if s>al:al=s
   if al>=be:
    break
- if len(TT)<4e5:TT[h]=(d,u,(u<=a0)*2+(u>=be),bc)
+ if len(TT)<4e5 and(not e or d>=e[0]):TT[h]=(d,u,(u<=a0)*2+(u>=be),bc)
  return u
 def q(s):return (int(s[1])-1)*8+ord(s[0])-97
 def c(p,l):
@@ -113,7 +113,7 @@ def c(p,l):
   f,h=t[0],t[-1];y=(K>>f)&1;z=1 if(not y and((H[sd]>>h)&1))else 0
   d[m]=f|(h<<6)|(z<<12)|(w<<13)
  if len(d)==1:return list(d)[0]
- r=list(d);R=r[0];o=6000
+ r=list(d);R=r[0];o=30000
  for e in range(1,17):
   n=0;a=0;z=[]
   for m in r:
